@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Real-Time Weather</string>
+    <string name="launcher_label">Weather Now</string>
+
+    <!-- Conditions (WMO codes) -->
+    <string name="condition_sunny">Sunny</string>
+    <string name="condition_clear">Clear</string>
+    <string name="condition_mostly_sunny">Mostly sunny</string>
+    <string name="condition_mostly_clear">Mostly clear</string>
+    <string name="condition_partly_cloudy">Partly cloudy</string>
+    <string name="condition_overcast">Overcast</string>
+    <string name="condition_fog">Fog</string>
+    <string name="condition_rime_fog">Freezing fog</string>
+    <string name="condition_drizzle_light">Light drizzle</string>
+    <string name="condition_drizzle">Drizzle</string>
+    <string name="condition_drizzle_dense">Heavy drizzle</string>
+    <string name="condition_freezing_drizzle_light">Light freezing drizzle</string>
+    <string name="condition_freezing_drizzle_dense">Freezing drizzle</string>
+    <string name="condition_rain_light">Light rain</string>
+    <string name="condition_rain">Rain</string>
+    <string name="condition_rain_heavy">Heavy rain</string>
+    <string name="condition_freezing_rain_light">Light freezing rain</string>
+    <string name="condition_freezing_rain_heavy">Heavy freezing rain</string>
+    <string name="condition_snow_light">Light snow</string>
+    <string name="condition_snow">Snow</string>
+    <string name="condition_snow_heavy">Heavy snow</string>
+    <string name="condition_snow_grains">Snow grains</string>
+    <string name="condition_showers_light">Light showers</string>
+    <string name="condition_showers">Showers</string>
+    <string name="condition_showers_violent">Violent showers</string>
+    <string name="condition_snow_showers_light">Light snow showers</string>
+    <string name="condition_snow_showers_heavy">Heavy snow showers</string>
+    <string name="condition_thunderstorm">Thunderstorm</string>
+    <string name="condition_thunderstorm_hail">Thunderstorm with hail</string>
+    <string name="condition_thunderstorm_hail_heavy">Thunderstorm with heavy hail</string>
+    <string name="condition_unknown">Unknown</string>
+
+    <!-- Main screen -->
+    <string name="now">Now</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="hourly_title">24-hour forecast</string>
+    <string name="daily_title">15-day forecast</string>
+    <string name="aqi_inline">Air quality: %1$d – %2$s</string>
+    <string name="pollen_inline">Pollen: %1$s</string>
+    <string name="updated_just_now">Updated just now</string>
+    <string name="updated_min_ago">Updated %1$d min ago</string>
+    <string name="updated_hours_ago">Updated %1$d h ago</string>
+    <string name="updated_days_ago">Updated %1$d d ago</string>
+    <string name="offline_cached">Offline – showing saved data</string>
+    <string name="loading">Loading weather…</string>
+    <string name="error_no_data">Couldn\'t load the weather. Check your connection and pull down to retry.</string>
+    <string name="data_attribution">Weather data by Open-Meteo.com (CC BY 4.0)</string>
+    <string name="my_location">My location</string>
+    <string name="sunrise_short">Sunrise</string>
+    <string name="sunset_short">Sunset</string>
+
+    <!-- Details -->
+    <string name="feels_like">Feels like</string>
+    <string name="feels_colder">Wind and humidity make it feel colder</string>
+    <string name="feels_warmer">Feels warmer than the actual temperature</string>
+    <string name="feels_similar">Similar to the actual temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="humidity_dry">Dry air</string>
+    <string name="humidity_comfortable">Comfortable</string>
+    <string name="humidity_humid">Humid</string>
+    <string name="wind">Wind</string>
+    <string name="wind_gusts">Gusts %1$s km/h</string>
+    <string name="uv_index">UV index</string>
+    <string name="uv_low">Low</string>
+    <string name="uv_moderate">Moderate</string>
+    <string name="uv_high">High</string>
+    <string name="uv_very_high">Very high</string>
+    <string name="uv_extreme">Extreme</string>
+    <string name="pressure">Pressure</string>
+    <string name="pressure_high">High pressure</string>
+    <string name="pressure_normal">Normal</string>
+    <string name="pressure_low">Low pressure</string>
+    <string name="visibility">Visibility</string>
+    <string name="visibility_excellent">Excellent</string>
+    <string name="visibility_good">Good</string>
+    <string name="visibility_moderate">Moderate</string>
+    <string name="visibility_poor">Poor</string>
+    <string name="sunrise_sunset">Sunrise &amp; sunset</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+    <string name="precipitation">Precipitation</string>
+    <string name="precip_chance">Chance today %1$d%%</string>
+    <string name="precip_now">Now: %1$s mm</string>
+
+    <string name="dir_n">N</string>
+    <string name="dir_ne">NE</string>
+    <string name="dir_e">E</string>
+    <string name="dir_se">SE</string>
+    <string name="dir_s">S</string>
+    <string name="dir_sw">SW</string>
+    <string name="dir_w">W</string>
+    <string name="dir_nw">NW</string>
+
+    <!-- Air quality & pollen -->
+    <string name="air_quality">Air quality</string>
+    <string name="european_aqi">European AQI</string>
+    <string name="aqi_good">Good</string>
+    <string name="aqi_fair">Fair</string>
+    <string name="aqi_moderate">Moderate</string>
+    <string name="aqi_poor">Poor</string>
+    <string name="aqi_very_poor">Very poor</string>
+    <string name="aqi_extremely_poor">Extremely poor</string>
+    <string name="pollen_very_low">Very low</string>
+    <string name="pollen_low">Low</string>
+    <string name="pollen_moderate">Moderate</string>
+    <string name="pollen_high">High</string>
+    <string name="pollen_alder">Alder</string>
+    <string name="pollen_birch">Birch</string>
+    <string name="pollen_grass">Grass</string>
+    <string name="pollen_mugwort">Mugwort</string>
+    <string name="pollen_olive">Olive</string>
+    <string name="pollen_ragweed">Ragweed</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_hpa">hPa</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_ugm3">Concentrations in µg/m³</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_manage_cities">Manage cities</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_current_location">Current location</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_clear">Clear</string>
+
+    <!-- Cities -->
+    <string name="cities_title">Cities</string>
+    <string name="search_hint">Search for a city</string>
+    <string name="use_my_location">Use my current location</string>
+    <string name="no_results">No cities found</string>
+    <string name="search_error">Search failed. Check your connection.</string>
+    <string name="remove">Remove</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="location_unavailable">Location unavailable. Make sure location is on and allowed.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="temp_unit">Temperature unit</string>
+    <string name="celsius">Celsius (°C)</string>
+    <string name="fahrenheit">Fahrenheit (°F)</string>
+    <string name="alerts_group">Notifications</string>
+    <string name="alerts_title">Severe weather alerts</string>
+    <string name="alerts_desc">For the first city: temperature below −10 °C, gusts above 60 km/h, heavy rain or snow, freezing rain and thunderstorms.</string>
+    <string name="background_title">Background updates (Xiaomi / HyperOS)</string>
+    <string name="background_desc">The app refreshes every 30 minutes in the background. HyperOS may stop it unless Autostart is on and Battery saver is set to “No restrictions”.</string>
+    <string name="open_autostart">Open Autostart settings</string>
+    <string name="open_battery">Open Battery saver settings</string>
+    <string name="show_setup_again">Show the setup guide again</string>
+    <string name="language_title">Language</string>
+    <string name="language_desc">App language (English / Shqip)</string>
+    <string name="language_follow_system">The app follows the phone language (English or Albanian).</string>
+    <string name="about_title">About</string>
+    <string name="version_fmt">Version %1$s</string>
+    <string name="icons_credit">Weather icons: original artwork, MIT license</string>
+    <string name="privacy_note">No account, no ads, no analytics. Your location is only sent to Open-Meteo to get the forecast.</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title">Welcome</string>
+    <string name="onb_subtitle">A few one-time steps so the weather, widgets and alerts stay up to date on HyperOS.</string>
+    <string name="onb_location_title">Location</string>
+    <string name="onb_location_desc">Show the weather where you are. Without it, Peja is shown until you add cities.</string>
+    <string name="onb_notifications_title">Notifications</string>
+    <string name="onb_notifications_desc">Alerts for extreme cold, strong wind, heavy rain and storms.</string>
+    <string name="onb_autostart_title">Autostart</string>
+    <string name="onb_autostart_desc">HyperOS blocks apps from starting in the background. Turn Autostart on for this app.</string>
+    <string name="onb_battery_title">Battery saver</string>
+    <string name="onb_battery_desc">Choose “No restrictions” for this app so background refresh keeps running.</string>
+    <string name="allow">Allow</string>
+    <string name="open">Open</string>
+    <string name="done">Done</string>
+    <string name="get_started">Get started</string>
+
+    <!-- Notifications -->
+    <string name="channel_alerts_name">Severe weather</string>
+    <string name="channel_alerts_desc">Extreme cold, strong gusts, heavy precipitation and thunderstorms</string>
+    <string name="alert_cold_title">Extreme cold in %1$s</string>
+    <string name="alert_cold_text">Temperatures down to %1$s. Dress warmly and protect pipes and plants.</string>
+    <string name="alert_wind_title">Strong wind gusts in %1$s</string>
+    <string name="alert_wind_text">Gusts up to %1$d km/h expected in the next hours.</string>
+    <string name="alert_condition_title">%1$s in %2$s</string>
+    <string name="alert_condition_text">Expected around %1$s.</string>
+
+    <!-- Widgets -->
+    <string name="widget_large_label">Weather 4×2</string>
+    <string name="widget_large_description">City, temperature, condition and the next 4 hours</string>
+    <string name="widget_small_label">Weather 2×2</string>
+    <string name="widget_small_description">Compact temperature and condition</string>
+    <string name="widget_no_data">Open the app to load the weather</string>
+</resources>
