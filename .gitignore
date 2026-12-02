@@ -1,0 +1,20 @@
+# Gradle / build
+.gradle/
+build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+!/app/debug.keystore
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+local.properties
+
+# Screenshot test output
+/app/screenshots/
+.kotlin/
