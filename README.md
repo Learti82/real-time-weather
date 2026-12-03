@@ -5,6 +5,9 @@ features follow the built-in ColorOS Weather app, but all of the code, icons and
 original. It is **100% free**: no API keys, no accounts, no ads, no analytics, no Firebase and no
 Google Play Services. All data comes from [Open-Meteo](https://open-meteo.com/).
 
+There's also a **web version (installable PWA)** in [`web/`](web/) with the same look, data,
+icons and languages. It can be hosted for free on Vercel. See [Web app (PWA) and Vercel](#web-app-pwa-and-vercel).
+
 | Clear night | Sunny day | Rain | Snow | Thunderstorm |
 |---|---|---|---|---|
 | ![](docs/screenshots/main_clear_night.jpg) | ![](docs/screenshots/main_sunny_day.jpg) | ![](docs/screenshots/main_rain_day.jpg) | ![](docs/screenshots/main_snow_day.jpg) | ![](docs/screenshots/main_thunderstorm.jpg) |
@@ -81,7 +84,9 @@ app/src/main/java/com/realtimeweather/app/
 ├── notify/                            Severe-weather notifications
 └── xiaomi/                            Autostart / battery-saver intents with fallbacks
 app/src/test/                          Unit tests + recorded API responses (fixtures/)
-tools/generate_icons.py                Generates the original vector icons
+web/                                   Web version (PWA): index.html, js/, css/, sw.js, manifest
+vercel.json                            Serves web/ on Vercel (no build step)
+tools/generate_icons.py                Generates the original icons (Android vectors + web SVG/PNG)
 ```
 
 ## Building
@@ -158,6 +163,44 @@ Optionally, open Recent apps, long-press the app's card and tap the **lock** ico
 Long-press an empty spot on the home screen → **Widgets** → search for **Weather Now** → pick **4×2**
 or **2×2**. The widgets show the first city in your list (the GPS city when there is one) and update
 after each refresh.
+
+## Web app (PWA) and Vercel
+
+`web/` contains a static web version of the app: plain HTML, CSS and JavaScript modules, with no
+build step and no dependencies. It has the same features as the Android main screen:
+
+- City pager with dots, the big temperature and the condition / min–max / AQI line
+- Animated gradient with particles
+- Pollen pill, 24-hour strip with sunrise/sunset and temperature curve, 15-day list, detail grid, AQI card
+- City search, add, remove and reorder; browser geolocation for "My location"; Peja as the fallback
+- Pull-to-refresh, refresh on open and every 15 minutes while visible, "Updated X min ago"
+- °C/°F, and English or Albanian
+
+It's a **Progressive Web App**:
+- A web manifest with regular and maskable icons, so you can install it to the home screen.
+- A service worker that makes it work **offline**. It caches the app itself and the last Open-Meteo
+  responses, and shows "Offline – showing saved data".
+- On Chrome, an installed copy also refreshes the saved forecasts in the background about every 30 minutes (Periodic Background Sync).
+
+The web version has no home-screen widgets and no Xiaomi autostart/battery settings; those need the native Android app.
+The browser has no reverse geocoder, so your GPS city is labelled "My location".
+
+**Deploying on Vercel:** import the GitHub repo. The root [`vercel.json`](vercel.json) tells Vercel to serve
+the `web/` folder as-is (no build step), so you don't need to change any settings. Vercel deploys the `main` branch to
+your production URL. Every other branch or pull request gets its own preview URL.
+
+**Installing the PWA on the phone:** open the site in Chrome → menu ⋮ → **Install app** (or use the
+Install button in the app's Settings). On iPhone, use Safari → Share → **Add to Home Screen**.
+
+**Running locally:** any static server works, for example:
+
+```bash
+cd web && python3 -m http.server 8080
+```
+
+Then open http://localhost:8080. Service workers need `localhost` or HTTPS.
+
+The web icons are generated from the same geometry as the Android icons: `python3 tools/generate_icons.py` writes both.
 
 ## Data sources
 
