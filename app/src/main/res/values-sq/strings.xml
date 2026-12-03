@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moti në kohë reale</string>
+    <string name="launcher_label">Moti Tani</string>
+
+    <!-- Gjendjet e motit (kodet WMO) -->
+    <string name="condition_sunny">Me diell</string>
+    <string name="condition_clear">Kthjellët</string>
+    <string name="condition_mostly_sunny">Kryesisht me diell</string>
+    <string name="condition_mostly_clear">Kryesisht kthjellët</string>
+    <string name="condition_partly_cloudy">Pjesërisht me re</string>
+    <string name="condition_overcast">Vranët</string>
+    <string name="condition_fog">Mjegull</string>
+    <string name="condition_rime_fog">Mjegull me ngricë</string>
+    <string name="condition_drizzle_light">Shi i imët i lehtë</string>
+    <string name="condition_drizzle">Shi i imët</string>
+    <string name="condition_drizzle_dense">Shi i imët i dendur</string>
+    <string name="condition_freezing_drizzle_light">Shi i imët i lehtë që ngrin</string>
+    <string name="condition_freezing_drizzle_dense">Shi i imët që ngrin</string>
+    <string name="condition_rain_light">Shi i lehtë</string>
+    <string name="condition_rain">Shi</string>
+    <string name="condition_rain_heavy">Shi i dendur</string>
+    <string name="condition_freezing_rain_light">Shi i lehtë që ngrin</string>
+    <string name="condition_freezing_rain_heavy">Shi i dendur që ngrin</string>
+    <string name="condition_snow_light">Borë e lehtë</string>
+    <string name="condition_snow">Borë</string>
+    <string name="condition_snow_heavy">Borë e dendur</string>
+    <string name="condition_snow_grains">Kokrriza bore</string>
+    <string name="condition_showers_light">Rrebeshe të lehta</string>
+    <string name="condition_showers">Rrebeshe shiu</string>
+    <string name="condition_showers_violent">Rrebeshe të fuqishme</string>
+    <string name="condition_snow_showers_light">Rrebeshe të lehta bore</string>
+    <string name="condition_snow_showers_heavy">Rrebeshe të dendura bore</string>
+    <string name="condition_thunderstorm">Stuhi me bubullima</string>
+    <string name="condition_thunderstorm_hail">Stuhi me breshër</string>
+    <string name="condition_thunderstorm_hail_heavy">Stuhi me breshër të fortë</string>
+    <string name="condition_unknown">E panjohur</string>
+
+    <!-- Ekrani kryesor -->
+    <string name="now">Tani</string>
+    <string name="today">Sot</string>
+    <string name="tomorrow">Nesër</string>
+    <string name="hourly_title">Parashikimi 24-orësh</string>
+    <string name="daily_title">Parashikimi 15-ditor</string>
+    <string name="aqi_inline">Cilësia e ajrit: %1$d – %2$s</string>
+    <string name="pollen_inline">Poleni: %1$s</string>
+    <string name="updated_just_now">Përditësuar tani</string>
+    <string name="updated_min_ago">Përditësuar para %1$d min</string>
+    <string name="updated_hours_ago">Përditësuar para %1$d orësh</string>
+    <string name="updated_days_ago">Përditësuar para %1$d ditësh</string>
+    <string name="offline_cached">Pa internet – të dhëna të ruajtura</string>
+    <string name="loading">Po ngarkohet moti…</string>
+    <string name="error_no_data">Moti nuk u ngarkua. Kontrolloni lidhjen dhe tërhiqni poshtë për ta provuar sërish.</string>
+    <string name="data_attribution">Të dhënat e motit nga Open-Meteo.com (CC BY 4.0)</string>
+    <string name="my_location">Vendndodhja ime</string>
+    <string name="sunrise_short">Lindja</string>
+    <string name="sunset_short">Perëndimi</string>
+
+    <!-- Detajet -->
+    <string name="feels_like">Ndihet si</string>
+    <string name="feels_colder">Era dhe lagështia e bëjnë më të ftohtë</string>
+    <string name="feels_warmer">Ndihet më ngrohtë se temperatura reale</string>
+    <string name="feels_similar">Afër temperaturës reale</string>
+    <string name="humidity">Lagështia</string>
+    <string name="humidity_dry">Ajër i thatë</string>
+    <string name="humidity_comfortable">E këndshme</string>
+    <string name="humidity_humid">Ajër i lagësht</string>
+    <string name="wind">Era</string>
+    <string name="wind_gusts">Shpërthime %1$s km/h</string>
+    <string name="uv_index">Indeksi UV</string>
+    <string name="uv_low">I ulët</string>
+    <string name="uv_moderate">Mesatar</string>
+    <string name="uv_high">I lartë</string>
+    <string name="uv_very_high">Shumë i lartë</string>
+    <string name="uv_extreme">Ekstrem</string>
+    <string name="pressure">Presioni</string>
+    <string name="pressure_high">Presion i lartë</string>
+    <string name="pressure_normal">Normal</string>
+    <string name="pressure_low">Presion i ulët</string>
+    <string name="visibility">Dukshmëria</string>
+    <string name="visibility_excellent">Shkëlqyeshme</string>
+    <string name="visibility_good">E mirë</string>
+    <string name="visibility_moderate">Mesatare</string>
+    <string name="visibility_poor">E dobët</string>
+    <string name="sunrise_sunset">Lindja dhe perëndimi</string>
+    <string name="sunrise">Lindja e diellit</string>
+    <string name="sunset">Perëndimi i diellit</string>
+    <string name="precipitation">Reshjet</string>
+    <string name="precip_chance">Mundësia sot %1$d%%</string>
+    <string name="precip_now">Tani: %1$s mm</string>
+
+    <string name="dir_n">V</string>
+    <string name="dir_ne">VL</string>
+    <string name="dir_e">L</string>
+    <string name="dir_se">JL</string>
+    <string name="dir_s">J</string>
+    <string name="dir_sw">JP</string>
+    <string name="dir_w">P</string>
+    <string name="dir_nw">VP</string>
+
+    <!-- Cilësia e ajrit dhe poleni -->
+    <string name="air_quality">Cilësia e ajrit</string>
+    <string name="european_aqi">AQI evropian</string>
+    <string name="aqi_good">E mirë</string>
+    <string name="aqi_fair">E pranueshme</string>
+    <string name="aqi_moderate">Mesatare</string>
+    <string name="aqi_poor">E dobët</string>
+    <string name="aqi_very_poor">Shumë e dobët</string>
+    <string name="aqi_extremely_poor">Jashtëzakonisht e dobët</string>
+    <string name="pollen_very_low">Shumë i ulët</string>
+    <string name="pollen_low">I ulët</string>
+    <string name="pollen_moderate">Mesatar</string>
+    <string name="pollen_high">I lartë</string>
+    <string name="pollen_alder">Verri</string>
+    <string name="pollen_birch">Mështekna</string>
+    <string name="pollen_grass">Bari</string>
+    <string name="pollen_mugwort">Pelini</string>
+    <string name="pollen_olive">Ulliri</string>
+    <string name="pollen_ragweed">Ambrozia</string>
+
+    <!-- Njësitë -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_hpa">hPa</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+    <string name="unit_mm">mm</string>
+    <string name="unit_ugm3">Përqendrimet në µg/m³</string>
+
+    <string name="cd_manage_cities">Menaxho qytetet</string>
+    <string name="cd_settings">Cilësimet</string>
+    <string name="cd_current_location">Vendndodhja aktuale</string>
+    <string name="cd_back">Prapa</string>
+    <string name="cd_clear">Pastro</string>
+
+    <!-- Qytetet -->
+    <string name="cities_title">Qytetet</string>
+    <string name="search_hint">Kërko një qytet</string>
+    <string name="use_my_location">Përdor vendndodhjen time</string>
+    <string name="no_results">Nuk u gjet asnjë qytet</string>
+    <string name="search_error">Kërkimi dështoi. Kontrolloni lidhjen.</string>
+    <string name="remove">Hiq</string>
+    <string name="move_up">Lëviz lart</string>
+    <string name="move_down">Lëviz poshtë</string>
+    <string name="location_unavailable">Vendndodhja nuk është e disponueshme. Sigurohuni që është e aktivizuar dhe e lejuar.</string>
+
+    <!-- Cilësimet -->
+    <string name="settings_title">Cilësimet</string>
+    <string name="temp_unit">Njësia e temperaturës</string>
+    <string name="celsius">Celsius (°C)</string>
+    <string name="fahrenheit">Fahrenheit (°F)</string>
+    <string name="alerts_group">Njoftimet</string>
+    <string name="alerts_title">Paralajmërime për mot të rrezikshëm</string>
+    <string name="alerts_desc">Për qytetin e parë: temperaturë nën −10 °C, erë me shpërthime mbi 60 km/h, shi ose borë e dendur, shi që ngrin dhe stuhi.</string>
+    <string name="background_title">Përditësimet në sfond (Xiaomi / HyperOS)</string>
+    <string name="background_desc">Aplikacioni përditësohet çdo 30 minuta në sfond. HyperOS mund ta ndalojë nëse Autostart nuk është aktiv dhe Kursyesi i baterisë nuk është vendosur në “Pa kufizime”.</string>
+    <string name="open_autostart">Hap cilësimet e Autostart</string>
+    <string name="open_battery">Hap cilësimet e Kursyesit të baterisë</string>
+    <string name="show_setup_again">Shfaq sërish udhëzuesin e konfigurimit</string>
+    <string name="language_title">Gjuha</string>
+    <string name="language_desc">Gjuha e aplikacionit (English / Shqip)</string>
+    <string name="language_follow_system">Aplikacioni ndjek gjuhën e telefonit (anglisht ose shqip).</string>
+    <string name="about_title">Rreth aplikacionit</string>
+    <string name="version_fmt">Versioni %1$s</string>
+    <string name="icons_credit">Ikonat e motit: punë origjinale, licenca MIT</string>
+    <string name="privacy_note">Pa llogari, pa reklama, pa analitikë. Vendndodhja juaj dërgohet vetëm te Open-Meteo për parashikimin.</string>
+
+    <!-- Konfigurimi fillestar -->
+    <string name="onb_title">Mirë se vini</string>
+    <string name="onb_subtitle">Disa hapa të njëhershëm që moti, widget-et dhe paralajmërimet të jenë gjithmonë të përditësuara në HyperOS.</string>
+    <string name="onb_location_title">Vendndodhja</string>
+    <string name="onb_location_desc">Shfaq motin aty ku jeni. Pa të, shfaqet Peja derisa të shtoni qytete.</string>
+    <string name="onb_notifications_title">Njoftimet</string>
+    <string name="onb_notifications_desc">Paralajmërime për të ftohtë ekstrem, erë të fortë, shi të dendur dhe stuhi.</string>
+    <string name="onb_autostart_title">Autostart</string>
+    <string name="onb_autostart_desc">HyperOS i bllokon aplikacionet të nisen në sfond. Aktivizoni Autostart për këtë aplikacion.</string>
+    <string name="onb_battery_title">Kursyesi i baterisë</string>
+    <string name="onb_battery_desc">Zgjidhni “Pa kufizime” për këtë aplikacion që përditësimi në sfond të vazhdojë.</string>
+    <string name="allow">Lejo</string>
+    <string name="open">Hap</string>
+    <string name="done">Gati</string>
+    <string name="get_started">Fillo</string>
+
+    <!-- Njoftimet -->
+    <string name="channel_alerts_name">Mot i rrezikshëm</string>
+    <string name="channel_alerts_desc">Të ftohtë ekstrem, erë e fortë, reshje të dendura dhe stuhi</string>
+    <string name="alert_cold_title">Të ftohtë ekstrem në %1$s</string>
+    <string name="alert_cold_text">Temperatura deri në %1$s. Vishuni ngrohtë dhe mbroni tubat dhe bimët.</string>
+    <string name="alert_wind_title">Erë e fortë në %1$s</string>
+    <string name="alert_wind_text">Pritet erë me shpërthime deri në %1$d km/h në orët në vijim.</string>
+    <string name="alert_condition_title">%1$s në %2$s</string>
+    <string name="alert_condition_text">Pritet rreth orës %1$s.</string>
+
+    <!-- Widget-et -->
+    <string name="widget_large_label">Moti 4×2</string>
+    <string name="widget_large_description">Qyteti, temperatura, gjendja dhe 4 orët në vijim</string>
+    <string name="widget_small_label">Moti 2×2</string>
+    <string name="widget_small_description">Temperatura dhe gjendja, në formë kompakte</string>
+    <string name="widget_no_data">Hapni aplikacionin për të ngarkuar motin</string>
+</resources>

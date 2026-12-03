@@ -1,0 +1,46 @@
+name: Android build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Unit tests (parsing, WMO mapping, timeline, alerts, UI render)
+        run: ./gradlew testDebugUnitTest --no-daemon
+
+      - name: Upload rendered screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: app/build/screenshots/
+
+      - name: Build APKs
+        run: ./gradlew assembleDebug assembleRelease --no-daemon
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: real-time-weather-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload release APK (minified, smoother)
+        uses: actions/upload-artifact@v4
+        with:
+          name: real-time-weather-release
+          path: app/build/outputs/apk/release/app-release.apk
